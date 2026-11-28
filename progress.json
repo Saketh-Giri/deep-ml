@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T19:30:33.604Z",
+  "generated_at": "2026-11-28T19:33:14.159Z",
   "items": {
     "problem:83": {
       "kind": "problem",
@@ -476,6 +476,17 @@
       "path": "math/0036-multivariate-gaussians",
       "first_solved_at": "2026-11-28T19:30:32.918Z",
       "last_pushed_at": "2026-11-28T19:30:32.918Z"
+    },
+    "math:23": {
+      "kind": "math",
+      "id": "23",
+      "title": "Law of Large Numbers and Central Limit Theorem",
+      "difficulty": "medium",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/23",
+      "path": "math/0023-law-of-large-numbers-and-central-limit-theorem",
+      "first_solved_at": "2026-11-28T19:33:13.596Z",
+      "last_pushed_at": "2026-11-28T19:33:13.596Z"
     }
   }
 }
