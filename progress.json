@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T17:53:08.665Z",
+  "generated_at": "2026-11-28T18:44:08.804Z",
   "items": {
     "problem:83": {
       "kind": "problem",
@@ -432,6 +432,17 @@
       "path": "math/0032-softmax-and-cross-entropy",
       "first_solved_at": "2026-11-28T17:53:07.986Z",
       "last_pushed_at": "2026-11-28T17:53:07.986Z"
+    },
+    "math:20": {
+      "kind": "math",
+      "id": "20",
+      "title": "Bayes' Theorem",
+      "difficulty": "medium",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/20",
+      "path": "math/0020-bayes-theorem",
+      "first_solved_at": "2026-11-28T18:44:08.258Z",
+      "last_pushed_at": "2026-11-28T18:44:08.258Z"
     }
   }
 }
